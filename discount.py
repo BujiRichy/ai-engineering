@@ -18,7 +18,6 @@ def get_number():
     return n
 
 number = get_number()
-print("Cameras:", number)
 
 
 #price per camera
@@ -26,7 +25,6 @@ def get_price():
     x = float(input("price of cameras: "))
     return x
 price = get_price()
-print("Price:", price)
 
 
 #subtotal,discount percentage,discount amount,total
@@ -38,6 +36,6 @@ total = subtotal - discount
 
 #print all
 print("Subtotal:", subtotal)
-print("Discount percentage:", discount)
+print("Discount percentage:", percent)
 print("Discount amount:", discount)
 print("Total:", total)
